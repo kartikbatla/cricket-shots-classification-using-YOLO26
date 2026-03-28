@@ -1,0 +1,13 @@
+Overall Accuracy: 99.79%
+
+Classification Report:
+                 precision    recall  f1-score   support
+
+          drive       1.00      0.99      1.00       124
+legglance-flick       1.00      1.00      1.00       112
+       pullshot       1.00      1.00      1.00       126
+          sweep       0.99      1.00      1.00       112
+
+       accuracy                           1.00       474
+      macro avg       1.00      1.00      1.00       474
+   weighted avg       1.00      1.00      1.00       474
